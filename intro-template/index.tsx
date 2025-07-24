@@ -1,7 +1,7 @@
 import Image from 'next/image'
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
-import { memo, useEffect, useState } from 'react'
+import { memo, useEffect, useState, JSX } from 'react'
 
 import cover from './cover.png'
 
