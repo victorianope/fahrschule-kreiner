@@ -16,7 +16,7 @@ export function AGBPage({ page, settings }: AGBPageProps) {
       <HomePageHead page={page} settings={settings} />
 
       <Layout>
-        <div className="space-y-20 mx-auto max-w-screen-2xl flex flex-col items-center">
+        <div className="space-y-20 mx-auto max-w-(--breakpoint-2xl) flex flex-col items-center">
           <span className='mt-20 text-gray-600 font-bold text-3xl -mb-10'>Allgemeine Geschäftsbedingungen der Farhschule</span>
           <a className='w-fit' href="/AGB.jpg" target="_blank">
             <Image

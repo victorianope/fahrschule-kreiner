@@ -19,7 +19,7 @@ export function DatenschutzPage({
       <HomePageHead page={page} settings={settings} />
 
       <Layout>
-        <div className="space-y-4 mx-auto max-w-screen-2xl text-gray-600 mt-20">
+        <div className="space-y-4 mx-auto max-w-(--breakpoint-2xl) text-gray-600 mt-20">
           <h1 className='text-4xl'>Datenschutz</h1>
           <h2 className='text-3xl'>Grundlegendes</h2>
           <p>Diese Datenschutzerklärung soll die Nutzer dieser Website über die Art, den Umfang und den Zweck der Erhebung und Verwendung personenbezogener Daten durch den Websitebetreiber</p>

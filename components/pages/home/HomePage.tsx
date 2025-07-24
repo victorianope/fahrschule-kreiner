@@ -72,7 +72,7 @@ export function HomePage({ page, settings }: HomePageProps) {
       <Layout>
         <div className="space-y-20">
           {/* Picture of car with a bit of text */}
-          <div className="flex flex-col lg:grid lg:grid-cols-5 gap-4 -mb-20">
+          <div className="flex flex-col lg:grid lg:grid-cols-5 gap-4 mb-0">
             <div className="lg:col-span-2 flex flex-col gap-4 justify-center items-center lg:items-left py-10 lg:py-00">
               <span className='font-bold text-4xl text-gray-700'>Pass your exam without difficulties</span>
               <span className='text-xl text-gray-600'>We offer these services so you can pass your exam with flying colours</span>
@@ -117,7 +117,7 @@ export function HomePage({ page, settings }: HomePageProps) {
           </div>
 
           {/* Our classes */}
-          <div className="bg-gradient-to-r from-[#0077B6] to-[#023E8A] px-4 md:px-16 lg:px-32 -mx-4 md:-mx-16 lg:-mx-32">
+          <div className="bg-linear-to-r from-[#0077B6] to-[#023E8A] px-4 md:px-16 lg:px-32 -mx-4 md:-mx-16 lg:-mx-32">
             <div className="flex flex-col gap-10 w-full justify-center pt-6 pb-7">
               <span className="text-white font-semibold text-2xl text-center">
                 What are you looking for?
@@ -222,7 +222,7 @@ export function HomePage({ page, settings }: HomePageProps) {
           </div>
 
           {/* Location */}
-          <div className="bg-gradient-to-r from-[#0077B6] to-[#023E8A] px-4 md:px-16 lg:px-32 -mx-4 md:-mx-16 lg:-mx-32">
+          <div className="bg-linear-to-r from-[#0077B6] to-[#023E8A] px-4 md:px-16 lg:px-32 -mx-4 md:-mx-16 lg:-mx-32">
             <div className="flex flex-col md:flex-row gap-5 w-full justify-around items-center pt-6 pb-7">
               <div className="flex flex-col items-center gap-3">
                 <MdLocationOn size={'60px'} color="#fff" />

@@ -1,5 +1,3 @@
-import 'tailwindcss/tailwind.css'
-
 import { IBM_Plex_Mono, Inter, Open_Sans, PT_Serif } from 'next/font/google'
 import localFont from 'next/font/local';
 

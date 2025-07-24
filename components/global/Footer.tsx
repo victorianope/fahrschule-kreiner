@@ -61,7 +61,7 @@ const FooterResources = () => (
 
 export function Footer() {
   return (
-    <footer className="bottom-0 w-full mx-auto max-w-screen-2xl px-12 py-12 text-center md:py-20 bg-white font-sans">
+    <footer className="bottom-0 w-full mx-auto max-w-(--breakpoint-2xl) px-12 py-12 text-center md:py-20 bg-white font-sans">
       <div className={'flex flex-col md:flex-row md:justify-between gap-5'}>
         <FooterContactUs />
         <FooterResources />

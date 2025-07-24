@@ -22,7 +22,7 @@ export function DerWegZuUnsPage({
       <HomePageHead page={page} settings={settings} />
 
       <Layout>
-        <div className="space-y-20 mx-auto max-w-screen-2xl">
+        <div className="space-y-20 mx-auto max-w-(--breakpoint-2xl)">
             <div className="flex flex-col-reverse md:grid md:grid-cols-4 gap-5 w-full justify-around items-center py-10">
               <iframe
                 className='md:col-span-3'
