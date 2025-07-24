@@ -13,7 +13,9 @@ module.exports = {
     fontFamily: {
       mono: 'var(--font-mono)',
       sans: 'var(--font-sans)',
+      open_sans: 'var(--font-open-sans)',
       serif: 'var(--font-serif)',
+      rezland: 'var(--font-rezland)'
     },
   },
   plugins: [require('@tailwindcss/typography')],

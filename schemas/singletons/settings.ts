@@ -31,6 +31,7 @@ export default defineType({
           ],
         },
       ],
+      hidden: true,
     }),
     defineField({
       name: 'footer',
@@ -59,6 +60,7 @@ export default defineType({
           },
         }),
       ],
+      hidden: true,
     }),
     defineField({
       name: 'ogImage',

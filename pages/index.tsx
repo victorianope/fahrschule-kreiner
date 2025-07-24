@@ -1,5 +1,4 @@
 import { HomePage } from 'components/pages/home/HomePage'
-import HomePagePreview from 'components/pages/home/HomePagePreview'
 import { readToken } from 'lib/sanity.api'
 import { getClient } from 'lib/sanity.client'
 import { homePageQuery, settingsQuery } from 'lib/sanity.queries'
@@ -18,19 +17,13 @@ interface Query {
 }
 
 export default function IndexPage(props: PageProps) {
-  const { page, settings, draftMode } = props
-
-  if (draftMode) {
-    return <HomePagePreview page={page} settings={settings} />
-  }
+  const { page, settings } = props
 
   return <HomePage page={page} settings={settings} />
 }
 
 const fallbackPage: HomePagePayload = {
-  title: '',
-  overview: [],
-  showcaseProjects: [],
+  title: 'Fahrschule Herbert Kreiner',
 }
 
 export const getStaticProps: GetStaticProps<PageProps, Query> = async (ctx) => {

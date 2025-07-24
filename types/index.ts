@@ -28,12 +28,23 @@ export interface ShowcaseProject {
 }
 
 // Page payloads
-
+/*
 export interface HomePagePayload {
   footer?: PortableTextBlock[]
   overview?: PortableTextBlock[]
-  showcaseProjects?: ShowcaseProject[]
   title?: string
+}
+*/
+
+export interface HomePagePayload {
+  title?: string
+  footer?: PortableTextBlock[]
+  holidays?: string
+}
+
+export interface BasicPagePayload {
+  title?: string
+  footer?: PortableTextBlock[]
 }
 
 export interface PagePayload {
