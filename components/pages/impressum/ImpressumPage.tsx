@@ -15,7 +15,7 @@ export function ImpressumPage({ page, settings }: ImpressumPageProps) {
       <HomePageHead page={page} settings={settings} />
 
       <Layout>
-        <div className="mx-auto max-w-screen-2xl flex flex-col gap-4 mt-20">
+        <div className="mx-auto max-w-(--breakpoint-2xl) flex flex-col gap-4 mt-20">
           <span className="text-gray-600 font-bold text-3xl">Impressum</span>
           <div className="flex flex-col gap-2">
             <span className="text-gray-600">

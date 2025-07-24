@@ -43,7 +43,7 @@ export function CustomPortableText({
             <ImageBox
               image={value}
               alt={value.alt}
-              classesWrapper="relative aspect-[16/9]"
+              classesWrapper="relative aspect-video"
             />
             {value?.caption && (
               <div className="font-sans text-sm text-gray-600">

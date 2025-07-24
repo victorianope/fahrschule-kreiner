@@ -20,7 +20,7 @@ export function KontaktPage({ page, settings }: KontaktPageProps) {
       <HomePageHead page={page} settings={settings} />
 
       <Layout>
-        <div className="mx-auto max-w-screen-2xl space-y-20 mt-20">
+        <div className="mx-auto max-w-(--breakpoint-2xl) space-y-20 mt-20">
           <div className="flex flex-col gap-10 items-center">
             <span className="text-3xl text-gray-700 font-bold">
               Where to contact us

@@ -42,16 +42,16 @@
     "styled-components": "6.1.19"
   },
   "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.11",
     "@types/react": "19.1.8",
-    "autoprefixer": "10.4.21",
     "eslint": "9.31.0",
     "eslint-config-next": "15.4.3",
     "eslint-plugin-simple-import-sort": "12.1.1",
     "postcss": "8.5.6",
     "prettier": "3.6.2",
     "prettier-plugin-packagejson": "2.5.19",
-    "prettier-plugin-tailwindcss": "0.5.11",
-    "tailwindcss": "3.4.1",
+    "prettier-plugin-tailwindcss": "0.6.14",
+    "tailwindcss": "4.1.11",
     "typescript": "5.8.3"
   }
 }
