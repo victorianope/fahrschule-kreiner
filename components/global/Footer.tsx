@@ -1,4 +1,3 @@
-import { CustomPortableText } from 'components/shared/CustomPortableText'
 import Image from 'next/image'
 import Link from 'next/link'
 import { MdLocationOn, MdOutlineEmail, MdPhone } from 'react-icons/md'
