@@ -2,8 +2,9 @@
 /**
  * This config is used to set up Sanity Studio that's mounted on the `/pages/studio/[[...index]].tsx` route
  */
-import { visionTool } from '@sanity/vision'
-import { apiVersion, basePath, dataset, projectId } from 'lib/sanity.api'
+import { debugSecrets } from '@sanity/preview-url-secret/sanity-plugin-debug-secrets'
+// import { visionTool } from '@sanity/vision'
+import { /* apiVersion,*/ basePath, dataset, projectId } from 'lib/sanity.api'
 import { locate } from 'plugins/locate'
 import { pageStructure, singletonPlugin } from 'plugins/settings'
 import { defineConfig } from 'sanity'
@@ -18,7 +19,6 @@ import timeline from 'schemas/objects/timeline'
 import youtube from 'schemas/objects/youtube'
 import home from 'schemas/singletons/home'
 import settings from 'schemas/singletons/settings'
-import { debugSecrets } from '@sanity/preview-url-secret/sanity-plugin-debug-secrets'
 
 const title = process.env.NEXT_PUBLIC_SANITY_PROJECT_TITLE
 
@@ -44,16 +44,16 @@ export default defineConfig({
     ],
   },
   plugins: [
-    presentationTool({
+    /* presentationTool({
       locate,
       previewUrl: {
         previewMode: {
           enable: '/api/draft',
         },
       },
-    }),
+    }), */
     structureTool({
-      structure: pageStructure([home, settings]),
+      structure: pageStructure([home]),
     }),
     // Configures the global "new document" button, and document actions, to suit the Settings document singleton
     singletonPlugin([home.name, settings.name]),
@@ -61,7 +61,7 @@ export default defineConfig({
     unsplashImageAsset(),
     // Vision lets you query your content with GROQ in the studio
     // https://www.sanity.io/docs/the-vision-plugin
-    visionTool({ defaultApiVersion: apiVersion }),
+    // visionTool({ defaultApiVersion: apiVersion }),
     // See url preview secrets in the schema for debugging
     process.env.NODE_ENV === 'development' && debugSecrets(),
   ].filter(Boolean),

@@ -1,6 +1,6 @@
 import { groq } from 'next-sanity'
 
-export const homePageQuery = groq`
+/* export const homePageQuery = groq`
   *[_type == "home"][0]{
     _id,
     footer,
@@ -14,6 +14,15 @@ export const homePageQuery = groq`
       title,
     },
     title,
+  }
+` */
+
+export const homePageQuery = groq`
+  *[_type == "home"][0]{
+    _id,
+    footer,
+    title,
+    holidays,
   }
 `
 
@@ -29,29 +38,6 @@ export const pagesBySlugQuery = groq`
     title,
     "slug": slug.current,
   }
-`
-
-export const projectBySlugQuery = groq`
-  *[_type == "project" && slug.current == $slug][0] {
-    _id,
-    client,
-    coverImage,
-    description,
-    duration,
-    overview,
-    site,
-    "slug": slug.current,
-    tags,
-    title,
-  }
-`
-
-export const projectPaths = groq`
-  *[_type == "project" && slug.current != null].slug.current
-`
-
-export const pagePaths = groq`
-  *[_type == "page" && slug.current != null].slug.current
 `
 
 export const settingsQuery = groq`

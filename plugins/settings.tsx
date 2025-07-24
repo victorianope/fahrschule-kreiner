@@ -54,13 +54,15 @@ export const pageStructure = (
     })
 
     // The default root list items (except custom ones)
+    /*
     const defaultListItems = S.documentTypeListItems().filter(
       (listItem) =>
         !typeDefArray.find((singleton) => singleton.name === listItem.getId()),
     )
+    */
 
     return S.list()
-      .title('Content')
-      .items([...singletonItems, S.divider(), ...defaultListItems])
+      .title('Inhalten')
+      .items([...singletonItems /*, S.divider(), ...defaultListItems */])
   }
 }
