@@ -10,7 +10,7 @@ export interface HomePageHeadProps {
 export default function HomePageHead({ settings, page }: HomePageHeadProps) {
   return (
     <SiteMeta
-      description={''}
+      description={'Wir helfen dir vom ersten Mal Schalten bis zum Führerschein in deiner Hand. In Erlangen Seit 1988'}
       image={settings?.ogImage}
       title={page?.title}
     />

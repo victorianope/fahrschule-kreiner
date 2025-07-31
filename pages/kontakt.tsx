@@ -37,7 +37,7 @@ export const getStaticProps: GetStaticProps<PageProps, Query> = async (ctx) => {
 
   return {
     props: {
-      page: page ?? fallbackPage,
+      page: page ? {...page, title: fallbackPage.title} : fallbackPage,
       settings: settings ?? {},
       draftMode,
       token: draftMode ? readToken : null,
