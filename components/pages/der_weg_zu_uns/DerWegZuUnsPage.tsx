@@ -36,7 +36,7 @@ export function DerWegZuUnsPage({
               <div className="flex flex-col items-center gap-3">
                 <MdLocationOn size={'60px'} color="#0077B6" />
                 <span className="text-gray-700 font-semibold text-2xl text-center">
-                  Find us in <br />{' '}
+                  Komm vorbei <br />{' '}
                 </span>
                 <a
                   className={
@@ -52,7 +52,7 @@ export function DerWegZuUnsPage({
                 <span className="mt-2 text-gray-600 font-medium text-xl text-center">
                   Büro Öffnungszeiten:
                   <br />
-                  Di/Mi/Do: 15:30-18:30
+                  Di-Do: 15:30-18:30
                 </span>
               </div>
             </div>

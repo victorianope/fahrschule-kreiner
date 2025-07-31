@@ -23,7 +23,7 @@ export function KontaktPage({ page, settings }: KontaktPageProps) {
         <div className="mx-auto max-w-(--breakpoint-2xl) space-y-20 mt-20">
           <div className="flex flex-col gap-10 items-center">
             <span className="text-3xl text-gray-700 font-bold">
-              Where to contact us
+              Wo Sie uns finden
             </span>
             <div className="flex flex-col md:grid md:grid-cols-3 gap-4 justify-around w-full">
               <div className="flex flex-col gap-3 text-center items-center px-1 py-3">
@@ -53,7 +53,7 @@ export function KontaktPage({ page, settings }: KontaktPageProps) {
                 </a>
                 <span className={'text-gray-600'}>
                   Büro Öffnungszeiten: <br />
-                  Di/Mi/Do: 15:30-18:30
+                  Di-Do: 15:30-18:30
                 </span>
               </div>
               <div className="flex flex-col gap-3 text-center items-center px-1 py-3">
@@ -90,6 +90,13 @@ export function KontaktPage({ page, settings }: KontaktPageProps) {
                 </div>
               </div>
             )}
+            <Image
+              className="py-10 w-3/4 md:w-1/2 xl:w-1/3"
+              src={'/black_side_nobg.png'}
+              width={750}
+              height={750}
+              alt={'Schwarzes Auto'}
+            />
           </div>
         </div>
       </Layout>
