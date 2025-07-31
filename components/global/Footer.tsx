@@ -6,7 +6,7 @@ import { FahrschuleLogo } from './Navbar'
 
 const FooterContactUs = () => (
   <div className={'flex flex-col text-left gap-3 text-gray-600'}>
-    <span className={'font-bold mb-1'}>Contact us</span>
+    <span className={'font-bold mb-1'}>Kontakt</span>
     <div className={'flex flex-row gap-1'}>
       <MdLocationOn size={'22px'} className="text-[#0077B6]" />
       <div className={'flex flex-col gap-1 items-left'}>

@@ -4,10 +4,11 @@ import Layout from 'components/shared/Layout'
 import ScrollUp from 'components/shared/ScrollUp'
 import dayjs from 'dayjs'
 import Image from 'next/image'
-import { FaCar,FaCaravan,FaCarSide,FaMotorcycle } from 'react-icons/fa'
-import { GiTeacher } from "react-icons/gi";
+import { FaCar, FaCaravan, FaCarSide, FaMotorcycle } from 'react-icons/fa'
+import { GiTeacher } from 'react-icons/gi'
 import { MdLocationOn, MdPhone } from 'react-icons/md'
-import { PiBuildingOfficeFill } from 'react-icons/pi'
+import { SiTicktick } from 'react-icons/si'
+import { PiBuildingOfficeFill, PiCertificate } from 'react-icons/pi'
 import type { HomePagePayload } from 'types'
 import { SettingsPayload } from 'types'
 
@@ -74,43 +75,61 @@ export function HomePage({ page, settings }: HomePageProps) {
           {/* Picture of car with a bit of text */}
           <div className="flex flex-col lg:grid lg:grid-cols-5 gap-4 mb-0">
             <div className="lg:col-span-2 flex flex-col gap-4 justify-center items-center lg:items-left py-10 lg:py-00">
-              <span className='font-bold text-4xl text-gray-700'>Pass your exam without difficulties</span>
-              <span className='text-xl text-gray-600'>We offer these services so you can pass your exam with flying colours</span>
+              <h1 className="font-bold text-4xl text-center text-gray-700">
+                Grünes Licht für deine Prüfung!
+              </h1>
+              <h2 className="text-xl text-center text-gray-600">
+                Wir helfen dir vom ersten Mal Schalten bis zum Führerschein in deiner Hand :)
+              </h2>
               <Image
-                className='py-4'
+                className="py-4"
                 src={'/blue_side.png'}
                 width={300}
                 height={300}
                 alt={'Schwarzes Auto'}
               />
             </div>
-            <div className="lg:col-span-3 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-1 xl:grid-cols-2 gap-6 bg-[#0077B675] py-16 px-6">
-              <div className='flex gap-4'>
-                <GiTeacher size={'40px'} className="text-white" />
-                <div className='flex flex-col gap-3 pt-2'>
-                  <span className='font-bold text-gray-700'>Theorieunterricht</span>
-                  <span className='text-gray-600'>Jeden Dienstag und Donnerstag ab 18:30 bis 20:00</span>
+            <div className="lg:col-span-3 flex flex-col gap-6 bg-[#0077B675] py-16 px-6">
+              <div className="flex gap-4">
+                <div className="w-10 h-10">
+                  <GiTeacher size={'40px'} className="text-white" />
+                </div>
+                <div className="flex flex-col gap-3 pt-2">
+                  <h3 className="font-bold text-xl text-gray-700">
+                    Online-Lernplattform
+                  </h3>
+                  <span className="text-lg text-gray-600">
+                    Hier kannst du alle Fragen der Prüfung finden und üben.{' '}
+                    <br /> Bei Fragen, kannst du jederzeit unsere Lehrer im
+                    Theorieunterricht ansprechen!
+                  </span>
                 </div>
               </div>
-              <div className='flex gap-4'>
-                <GiTeacher size={'40px'} className="text-white" />
-                <div className='flex flex-col gap-3 pt-2'>
-                  <span className='font-bold text-gray-700'>Theorieunterricht</span>
-                  <span className='text-gray-600'>Jeden Dienstag und Donnerstag ab 18:30 bis 20:00</span>
+              <div className="flex gap-4">
+                <div className="w-10 h-10 pl-1 pr-2">
+                  <SiTicktick size={'30px'} className="text-white" />
+                </div>
+                <div className="flex flex-col gap-3 pt-2">
+                  <h3 className="font-bold text-xl text-gray-700">
+                    Übung macht den Meister
+                  </h3>
+                  <span className="text-lg text-gray-600">
+                    Die Lernplattform merkt sich falsche Antworten und hilft dir
+                    durch zusätzliche Übungen auch die schwierigsten Fragen zu
+                    meistern.
+                  </span>
                 </div>
               </div>
-              <div className='flex gap-4'>
-                <GiTeacher size={'40px'} className="text-white" />
-                <div className='flex flex-col gap-3 pt-2'>
-                  <span className='font-bold text-gray-700'>Theorieunterricht</span>
-                  <span className='text-gray-600'>Jeden Dienstag und Donnerstag ab 18:30 bis 20:00</span>
+              <div className="flex gap-4">
+                <div className="w-10 h-10">
+                  <PiCertificate size={'40px'} className="text-white" />
                 </div>
-              </div>
-              <div className='flex gap-4'>
-                <GiTeacher size={'40px'} className="text-white" />
-                <div className='flex flex-col gap-3 pt-2'>
-                  <span className='font-bold text-gray-700'>Theorieunterricht</span>
-                  <span className='text-gray-600'>Jeden Dienstag und Donnerstag ab 18:30 bis 20:00</span>
+                <div className="flex flex-col gap-3 pt-2">
+                  <h3 className="font-bold text-xl text-gray-700">Prüfungsmodus</h3>
+                  <span className="text-lg text-gray-600">
+                    Eine Simulation der offiziellen Prüfung in der du testen
+                    kannst ob du bereit bist.
+                  </span>
                 </div>
               </div>
             </div>
@@ -120,7 +139,7 @@ export function HomePage({ page, settings }: HomePageProps) {
           <div className="bg-linear-to-r from-[#0077B6] to-[#023E8A] px-4 md:px-16 lg:px-32 -mx-4 md:-mx-16 lg:-mx-32">
             <div className="flex flex-col gap-10 w-full justify-center pt-6 pb-7">
               <span className="text-white font-semibold text-2xl text-center">
-                What are you looking for?
+                Unsere Führerscheine
               </span>
               <div className="grid grid-rows-3 md:grid-rows-1 md:grid-cols-3 gap-4 justify-around">
                 <div className="flex flex-col gap-2 items-center">
@@ -152,7 +171,7 @@ export function HomePage({ page, settings }: HomePageProps) {
 
           <div className="flex flex-col gap-10 items-center">
             <span className="text-3xl text-gray-700 font-bold">
-              Where to contact us
+              Wo Sie uns finden
             </span>
             <div className="flex flex-col md:grid md:grid-cols-3 gap-4 justify-around w-full">
               <div className="flex flex-col gap-3 text-center items-center px-1 py-3">
@@ -182,7 +201,7 @@ export function HomePage({ page, settings }: HomePageProps) {
                 </a>
                 <span className={'text-gray-600'}>
                   Büro Öffnungszeiten: <br />
-                  Di/Mi/Do: 15:30-18:30
+                  Di-Do: 15:30-18:30
                 </span>
               </div>
               <div className="flex flex-col gap-3 text-center items-center px-1 py-3">
@@ -227,7 +246,7 @@ export function HomePage({ page, settings }: HomePageProps) {
               <div className="flex flex-col items-center gap-3">
                 <MdLocationOn size={'60px'} color="#fff" />
                 <span className="text-white font-semibold text-2xl text-center">
-                  Find us in <br />{' '}
+                  Komm vorbei <br />{' '}
                 </span>
                 <a
                   className={
@@ -243,7 +262,7 @@ export function HomePage({ page, settings }: HomePageProps) {
                 <span className="mt-2 text-white font-medium text-xl text-center">
                   Öffnungszeiten:
                   <br />
-                  Di/Mi/Do: 15:30-18:30
+                  Di-Do: 15:30-18:30
                 </span>
               </div>
               <iframe
@@ -260,7 +279,7 @@ export function HomePage({ page, settings }: HomePageProps) {
           {/* Ratings from google */}
           <div className="flex flex-col gap-20 items-center">
             <span className="text-3xl text-gray-700 font-bold">
-              Our students&apos; ratings
+              Das sagen unsere Schüler:innen
             </span>
             <div className="flex flex-col md:grid md:grid-cols-3 gap-6 md:gap-4 justify-around">
               {GOOGLE_REVIEWS.map(
