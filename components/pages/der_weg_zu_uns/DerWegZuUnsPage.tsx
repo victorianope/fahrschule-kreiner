@@ -52,7 +52,7 @@ export function DerWegZuUnsPage({
                 <span className="mt-2 text-gray-600 font-medium text-xl text-center">
                   Büro Öffnungszeiten:
                   <br />
-                  Di-Do: 15:30-18:30
+                  Di-Mi-Do: 15:30-18:30
                 </span>
               </div>
             </div>

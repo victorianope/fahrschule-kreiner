@@ -19,8 +19,8 @@ export default defineType({
     }),
     defineField({
       name: 'holidays',
-      description: `Write the range of the holidays. No text means no holidays. Ein Beispiel ist "Ab TT.MM bis TT.MM"`,
-      title: 'Urlaub text',
+      description: `Das Text des Urlaubsinfo. Ein Beispiel ist "Ab TT.MM bis TT.MM". Leer (kein Text) bedeutet kein Urlaub Text`,
+      title: 'Urlaub Text',
       type: 'string',
     }),
   ],

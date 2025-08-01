@@ -52,7 +52,7 @@ export const FahrschuleLogo = ({
 
 export function Navbar({ menuItems }: NavbarProps) {
   return (
-    <div className="sticky top-0 z-10 flex flex-wrap justify-between md:justify-start items-center gap-x-20 bg-linear-to-r from-[#0077B6] to-[#023E8A] px-4 py-4 backdrop-blur-sm md:px-16 md:py-5 lg:px-32">
+    <div className="static md:sticky top-0 z-10 flex flex-wrap justify-between md:justify-start items-center w-full gap-x-3 md:gap-x-20 bg-linear-to-r from-[#0077B6] to-[#023E8A] px-4 py-4 backdrop-blur-sm md:px-16 md:py-5 lg:px-32">
       <Link
         key="home"
         className={`text-lg font-extrabold text-black hover:text-black md:text-xl`}

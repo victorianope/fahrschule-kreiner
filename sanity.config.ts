@@ -5,10 +5,8 @@
 import { debugSecrets } from '@sanity/preview-url-secret/sanity-plugin-debug-secrets'
 // import { visionTool } from '@sanity/vision'
 import { /* apiVersion,*/ basePath, dataset, projectId } from 'lib/sanity.api'
-import { locate } from 'plugins/locate'
 import { pageStructure, singletonPlugin } from 'plugins/settings'
 import { defineConfig } from 'sanity'
-import { presentationTool } from 'sanity/presentation'
 import { structureTool } from 'sanity/structure'
 import { unsplashImageAsset } from 'sanity-plugin-asset-source-unsplash'
 import page from 'schemas/documents/page'
@@ -19,6 +17,7 @@ import timeline from 'schemas/objects/timeline'
 import youtube from 'schemas/objects/youtube'
 import home from 'schemas/singletons/home'
 import settings from 'schemas/singletons/settings'
+import { vercelDeployTool } from 'sanity-plugin-vercel-deploy'
 
 const title = process.env.NEXT_PUBLIC_SANITY_PROJECT_TITLE
 
@@ -44,6 +43,7 @@ export default defineConfig({
     ],
   },
   plugins: [
+    vercelDeployTool(),
     /* presentationTool({
       locate,
       previewUrl: {
