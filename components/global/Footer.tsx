@@ -66,7 +66,7 @@ export function Footer() {
         <FooterResources />
         <div className="flex flex-row-reverse sm:flex-row items-center justify-left md:justify-start gap-10 w-base">
           <FahrschuleLogo textColor='#000' />
-          <Image className='block md:hidden lg:block' src={'/black_corner.png'} width={200} height={150} alt="Schwarzes Auto" />
+          <Image className='block w-1/3 md:w-auto md:hidden lg:block' src={'/black_corner.png'} width={200} height={150} alt="Schwarzes Auto" />
         </div>
       </div>
       <div className={'mt-10 text-gray-600'}>
