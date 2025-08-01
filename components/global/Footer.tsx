@@ -10,7 +10,7 @@ const FooterContactUs = () => (
     <div className={'flex flex-row gap-1'}>
       <MdLocationOn size={'22px'} className="text-[#0077B6]" />
       <div className={'flex flex-col gap-1 items-left'}>
-        <span className={'text-gray-600'}>Addresse</span>
+        <span className={'text-gray-600'}>Adresse</span>
         <a className={'text-gray-600 hover:underline'} href='https://maps.app.goo.gl/CxyzbziA7avbqcBL7' target='_blank'>
           Hilpertstraße 19 - 91052 Erlangen
         </a>
