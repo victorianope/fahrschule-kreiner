@@ -2,7 +2,6 @@
 /**
  * This config is used to set up Sanity Studio that's mounted on the `/pages/studio/[[...index]].tsx` route
  */
-import { debugSecrets } from '@sanity/preview-url-secret/sanity-plugin-debug-secrets'
 // import { visionTool } from '@sanity/vision'
 import { /* apiVersion,*/ basePath, dataset, projectId } from 'lib/sanity.api'
 import { pageStructure, singletonPlugin } from 'plugins/settings'
@@ -62,7 +61,5 @@ export default defineConfig({
     // Vision lets you query your content with GROQ in the studio
     // https://www.sanity.io/docs/the-vision-plugin
     // visionTool({ defaultApiVersion: apiVersion }),
-    // See url preview secrets in the schema for debugging
-    process.env.NODE_ENV === 'development' && debugSecrets(),
   ].filter(Boolean),
 })

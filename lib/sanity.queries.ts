@@ -1,36 +1,19 @@
-import { groq } from 'next-sanity'
+import { defineQuery } from 'next-sanity'
 
-/* export const homePageQuery = groq`
-  *[_type == "home"][0]{
-    _id,
-    footer,
-    overview,
-    showcaseProjects[]->{
-      _type,
-      coverImage,
-      overview,
-      "slug": slug.current,
-      tags,
-      title,
-    },
-    title,
-  }
-` */
-
-export const homePageQuery = groq`
+export const homePageQuery = defineQuery(`
   *[_type == "home"][0]{
     _id,
     footer,
     title,
     holidays,
   }
-`
+`)
 
-export const homePageTitleQuery = groq`
+export const homePageTitleQuery = defineQuery(`
   *[_type == "home"][0].title
-`
+`)
 
-export const pagesBySlugQuery = groq`
+export const pagesBySlugQuery = defineQuery(`
   *[_type == "page" && slug.current == $slug][0] {
     _id,
     body,
@@ -38,9 +21,9 @@ export const pagesBySlugQuery = groq`
     title,
     "slug": slug.current,
   }
-`
+`)
 
-export const settingsQuery = groq`
+export const settingsQuery = defineQuery(`
   *[_type == "settings"][0]{
     footer,
     menuItems[]->{
@@ -50,4 +33,4 @@ export const settingsQuery = groq`
     },
     ogImage,
   }
-`
+`)
