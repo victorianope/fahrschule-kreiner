@@ -1,6 +1,11 @@
 import type { PortableTextBlock } from '@portabletext/react'
 import type { Image } from 'sanity'
 
+export interface SharedPageProps {
+  draftMode: boolean
+  token: string
+}
+
 export interface MenuItem {
   _type: string
   slug?: string

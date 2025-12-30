@@ -82,7 +82,7 @@ export function HomePage({ page, settings }: HomePageProps) {
                 <span className="font-bold text-center font-open_sans text-[#0077B6] text-6xl md:text-7xl xl:text-8xl mb-5">
                   Ferien
                 </span>
-                <span className="font-medium text-center text-gray-600 text-2xl lg:text-3xl text-center">
+                <span className="font-medium text-center text-gray-600 text-2xl lg:text-3xl">
                   {holidays}
                 </span>
               </div>

@@ -25,7 +25,6 @@ export function AGBPage({ page, settings }: AGBPageProps) {
               alt="Allgemeine Geschäftsbedingungen der Farhschule"
               src={'/AGB.jpg'}
               className="cursor-pointer shadow-lg rounded-lg"
-              onClick={() => console.log('heh')}
             />
           </a>
           <a className='text-blue-500 underline' href="/FahrschuleKreiner_AGB.pdf" target='_blank'>Die allgemeinen Geschäftsbedingungen der Fahrschule können hier heruntergeladen werden.</a>
