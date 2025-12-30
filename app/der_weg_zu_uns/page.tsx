@@ -1,23 +1,13 @@
 import { DerWegZuUnsPage } from 'components/pages/der_weg_zu_uns/DerWegZuUnsPage'
-import sanityFetchSettings from 'plugins/sanityFetchSettings'
-import { HomePagePayload } from 'types'
+import { Metadata } from 'next'
 
-const fallbackPage: HomePagePayload = {
+export const metadata: Metadata = {
   title: 'Der Weg zu Uns - Fahrschule Herbert Kreiner',
-}
-
-async function getData() {
-  const settings = await sanityFetchSettings()
-
-  return {
-    page: fallbackPage,
-    settings: settings ?? {},
-    token: null,
-  }
+  description:
+    'Wir helfen dir vom ersten Mal Schalten bis zum Führerschein in deiner Hand. In Erlangen Seit 1988',
 }
 
 export default async function DerWegZuUnsLinkPage() {
-  const { page, settings } = await getData()
 
-  return <DerWegZuUnsPage page={page} settings={settings} />
+  return <DerWegZuUnsPage  />
 }

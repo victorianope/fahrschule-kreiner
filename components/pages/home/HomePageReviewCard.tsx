@@ -1,4 +1,4 @@
-"use client"
+'use client'
 
 import dayjs from 'dayjs'
 import relativeTime from 'dayjs/plugin/relativeTime'
@@ -46,7 +46,7 @@ export function HomePageReviewCard({
         </div>
         <div className="px-4 mt-4 transition-all duration-100 ease-linear">
           <span className="whitespace-pre-wrap text-gray-700">
-            {seeMore ? description : description.split("\n")[0] + '..'}
+            {seeMore ? description : description.split('\n')[0] + '..'}
           </span>
         </div>
       </div>

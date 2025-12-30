@@ -1,23 +1,24 @@
 import { KontaktPage } from 'components/pages/kontakt/Kontakt'
-import sanityFetchSettings from 'plugins/sanityFetchSettings'
-import { HomePagePayload } from 'types'
+import { Metadata } from 'next'
+import sanityFetchHomepage from 'plugins/sanityFetchHome'
 
-const fallbackPage: HomePagePayload = {
+export const metadata: Metadata = {
   title: 'Kontakt - Fahrschule Herbert Kreiner',
+  description:
+    'Wir helfen dir vom ersten Mal Schalten bis zum Führerschein in deiner Hand. In Erlangen Seit 1988',
 }
 
 async function getData() {
-  const settings = await sanityFetchSettings()
+  const page = await sanityFetchHomepage()
 
   return {
-    page: fallbackPage,
-    settings: settings ?? {},
+    page: page ? { ...page } : {},
     token: null,
   }
 }
 
 export default async function KontaktLinkPage() {
-  const { page, settings } = await getData()
+  const { page } = await getData()
 
-  return <KontaktPage page={page} settings={settings} />
+  return <KontaktPage page={page} />
 }
