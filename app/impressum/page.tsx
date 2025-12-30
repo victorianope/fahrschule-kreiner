@@ -1,23 +1,12 @@
-import { ImpressumPage } from 'components/pages/impressum/ImpressumPage';
-import sanityFetchSettings from 'plugins/sanityFetchSettings'
-import { HomePagePayload } from 'types'
+import { ImpressumPage } from 'components/pages/impressum/ImpressumPage'
+import { Metadata } from 'next'
 
-const fallbackPage: HomePagePayload = {
+export const metadata: Metadata = {
   title: 'Impressum - Fahrschule Herbert Kreiner',
-}
-
-async function getData() {
-  const settings = await sanityFetchSettings()
-
-  return {
-    page: fallbackPage,
-    settings: settings ?? {},
-    token: null,
-  }
+  description:
+    'Wir helfen dir vom ersten Mal Schalten bis zum Führerschein in deiner Hand. In Erlangen Seit 1988',
 }
 
 export default async function ImpressumLinkPage() {
-  const { page, settings } = await getData()
-
-  return <ImpressumPage page={page} settings={settings} />
+  return <ImpressumPage />
 }

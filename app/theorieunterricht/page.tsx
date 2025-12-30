@@ -1,23 +1,12 @@
 import { TheorieunterrichtPage } from 'components/pages/theorieunterricht/Theorieunterricht';
-import sanityFetchSettings from 'plugins/sanityFetchSettings'
-import { HomePagePayload } from 'types'
+import { Metadata } from 'next';
 
-const fallbackPage: HomePagePayload = {
-  title: 'AGB - Fahrschule Herbert Kreiner',
-}
-
-async function getData() {
-  const settings = await sanityFetchSettings()
-
-  return {
-    page: fallbackPage,
-    settings: settings ?? {},
-    token: null,
-  }
+export const metadata: Metadata = {
+  title: 'Theorieunterricht - Fahrschule Herbert Kreiner',
+  description:
+    'Wir helfen dir vom ersten Mal Schalten bis zum Führerschein in deiner Hand. In Erlangen Seit 1988',
 }
 
 export default async function TheorieunterrichtLinkPage() {
-  const { page, settings } = await getData()
-
-  return <TheorieunterrichtPage page={page} settings={settings} />
+  return <TheorieunterrichtPage />
 }

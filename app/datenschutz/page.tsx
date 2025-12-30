@@ -1,23 +1,12 @@
 import { DatenschutzPage } from 'components/pages/datenschutz/DatenschutzPage'
-import sanityFetchSettings from 'plugins/sanityFetchSettings'
-import { HomePagePayload } from 'types'
+import { Metadata } from 'next'
 
-const fallbackPage: HomePagePayload = {
-  title: 'Datenschutz - Fahrschule Herbert Kreiner',
-}
-
-async function getData() {
-  const settings = await sanityFetchSettings()
-
-  return {
-    page: fallbackPage,
-    settings: settings ?? {},
-    token: null,
-  }
+export const metadata: Metadata = {
+  title: 'AGB - Fahrschule Herbert Kreiner',
+  description:
+    'Wir helfen dir vom ersten Mal Schalten bis zum Führerschein in deiner Hand. In Erlangen Seit 1988',
 }
 
 export default async function DatenschutzLinkPage() {
-  const { page, settings } = await getData()
-
-  return <DatenschutzPage page={page} settings={settings} />
+  return <DatenschutzPage />
 }

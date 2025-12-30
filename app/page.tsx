@@ -4,24 +4,25 @@ import sanityFetchHomepage from 'plugins/sanityFetchHome'
 import sanityFetchSettings from 'plugins/sanityFetchSettings'
 import { HomePagePayload } from 'types'
 import { HomePage } from 'components/pages/home/HomePage'
+import { Metadata } from 'next'
 
-const fallbackPage: HomePagePayload = {
+
+export const metadata: Metadata = {
   title: 'Fahrschule Herbert Kreiner',
+  description: 'Wir helfen dir vom ersten Mal Schalten bis zum Führerschein in deiner Hand. In Erlangen Seit 1988',
 }
 
 async function getData() {
   const page = await sanityFetchHomepage()
-  const settings = await sanityFetchSettings()
 
   return {
-    page: page ? { ...page, title: fallbackPage.title } : fallbackPage,
-    settings: settings ?? {},
+    page: page ? { ...page } : {},
     token: null,
   }
 }
 
 export default async function IndexPage() {
-  const { page, settings } = await getData()
+  const { page } = await getData()
 
-  return <HomePage page={page} settings={settings} />
+  return <HomePage page={page}  />
 }

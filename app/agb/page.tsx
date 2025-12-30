@@ -1,23 +1,12 @@
 import { AGBPage } from 'components/pages/agb/AGBPage'
-import sanityFetchSettings from 'plugins/sanityFetchSettings'
-import { HomePagePayload } from 'types'
+import { Metadata } from 'next'
 
-const fallbackPage: HomePagePayload = {
+export const metadata: Metadata = {
   title: 'AGB - Fahrschule Herbert Kreiner',
-}
-
-async function getData() {
-  const settings = await sanityFetchSettings()
-
-  return {
-    page: fallbackPage,
-    settings: settings ?? {},
-    token: null,
-  }
+  description:
+    'Wir helfen dir vom ersten Mal Schalten bis zum Führerschein in deiner Hand. In Erlangen Seit 1988',
 }
 
 export default async function AGBLinkPage() {
-  const { page, settings } = await getData()
-
-  return <AGBPage page={page} settings={settings} />
+  return <AGBPage />
 }

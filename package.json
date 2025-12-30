@@ -2,8 +2,8 @@
   "name": "fahrschule-herbert-kreiner",
   "private": true,
   "scripts": {
-    "build": "next build",
-    "dev": "next",
+    "build": "next build --webpack",
+    "dev": "next --webpack",
     "format": "npx prettier --write . --ignore-path .gitignore",
     "lint": "next lint -- --ignore-path .gitignore",
     "lint:fix": "npm run format && npm run lint -- --fix",

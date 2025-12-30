@@ -18,10 +18,6 @@ export default function StudioPage() {
   return (
     <NextStudio
       config={config}
-      // This prop is for demo purposes on the deployment hosted by Sanity, you can safely delete it
-      unstable_noAuthBoundary={
-        process.env.NEXT_PUBLIC_UNSTABLE_NOAUTHBOUNDARY === 'true'
-      }
     />
   )
 }
