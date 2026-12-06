@@ -219,7 +219,7 @@ export function HomePage({ page }: HomePageProps) {
               </a>
               <span className={'text-gray-600'}>
                 Büro Öffnungszeiten: <br />
-                Di-Mi-Do: 15:30-18:30
+                Di-Mi-Do: 13:30-18:30
               </span>
             </div>
             <div className="flex flex-col gap-3 text-center items-center px-1 py-3">
@@ -257,7 +257,7 @@ export function HomePage({ page }: HomePageProps) {
               <span className="mt-2 text-white font-medium text-xl text-center">
                 Öffnungszeiten:
                 <br />
-                Di-Mi-Do: 15:30-18:30
+                Di-Mi-Do: 13:30-18:30
               </span>
             </div>
             <iframe
